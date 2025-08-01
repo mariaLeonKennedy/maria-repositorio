@@ -1,0 +1,17 @@
+.conteiner {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 10px;
+    background-color: darkcyan;
+    padding: 10px;
+}
+.conteiner {
+    background-color: cyan;
+}
+.menu{
+    grid-column: 3;
+    grid-row: 1/span 2;
+}
+.rodape {
+    grid-column: 1 / span 3;
+}
